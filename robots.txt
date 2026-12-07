@@ -10,4 +10,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://proptech-rent-roll-ocr-guide.vercel.app/sitemap.xml
+Sitemap: https://wumuzi918-del.github.io/proptech-rent-roll-ocr-guide/sitemap.xml
